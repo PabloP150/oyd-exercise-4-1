@@ -1,0 +1,4 @@
+events_table_arn = "arn:aws:dynamodb:us-west-2:010526283195:table/oyd-ex41-user-events-dev"
+events_table_name = "oyd-ex41-user-events-dev"
+log_bucket_arn = "arn:aws:s3:::oyd-ex41-logistics-logs-331704-dev"
+log_bucket_name = "oyd-ex41-logistics-logs-331704-dev"

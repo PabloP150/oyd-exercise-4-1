@@ -1,0 +1,23 @@
+# Local Terraform directories and plugin cache
+.terraform/
+.terraform.lock.hcl
+
+# State files (may contain secrets)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash log
+crash.log
+crash.*.log
+
+# Plan output
+*.tfplan
+
+# Sensitive variable files (we keep terraform.tfvars committed for the exercise)
+*.auto.tfvars
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
